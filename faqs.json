@@ -1,0 +1,82 @@
+[
+  {
+    "question": "What are the college timings?",
+    "keywords": ["college timings", "opening hours", "college hours", "timings"],
+    "answer": "Fictional sample: Maple Grove College is open Monday to Friday, 8:00 a.m. to 5:00 p.m."
+  },
+  {
+    "question": "Where is the college located?",
+    "keywords": ["college located", "college location", "address", "where is the college"],
+    "answer": "Fictional sample: Maple Grove College is at 10 Learning Lane, Exampletown. This is an invented address."
+  },
+  {
+    "question": "What courses are available?",
+    "keywords": ["courses", "course list", "programs", "subjects offered"],
+    "answer": "Fictional sample: The college offers courses in Computing, Business, Biology, and Art."
+  },
+  {
+    "question": "How can I apply for admission?",
+    "keywords": ["apply", "application", "admissions", "how to enroll"],
+    "answer": "Fictional sample: Fill out the application form on the Maple Grove College website and bring it to the admissions office."
+  },
+  {
+    "question": "What are the admission requirements?",
+    "keywords": ["admission requirements", "requirements", "documents for admission", "eligibility"],
+    "answer": "Fictional sample: Applicants need a completed form, school transcripts, and one photo ID."
+  },
+  {
+    "question": "Is there a library?",
+    "keywords": ["library", "books", "study room"],
+    "answer": "Fictional sample: Yes. The library is on the ground floor and has books, computers, and quiet study spaces."
+  },
+  {
+    "question": "What facilities are available?",
+    "keywords": ["facilities", "campus facilities", "student services"],
+    "answer": "Fictional sample: Students can use the library, computer lab, cafeteria, sports field, and student support desk."
+  },
+  {
+    "question": "How can I contact the college?",
+    "keywords": ["contact", "phone number", "email", "call the college"],
+    "answer": "Fictional sample: Email hello@example.invalid or call 000-555-0100. These contact details are not real."
+  },
+  {
+    "question": "When does the semester start?",
+    "keywords": ["semester start", "term start", "start date", "school year"],
+    "answer": "Fictional sample: The autumn semester starts on September 1. Please check the college calendar for updates."
+  },
+  {
+    "question": "How much is tuition?",
+    "keywords": ["tuition", "fees", "college cost", "price"],
+    "answer": "Fictional sample: Tuition is 1,000 pretend credits per semester. This amount is made up."
+  },
+  {
+    "question": "Is there a cafeteria?",
+    "keywords": ["cafeteria", "food", "lunch", "meal"],
+    "answer": "Fictional sample: Yes. The cafeteria serves snacks and lunch on school days from 11:00 a.m. to 2:00 p.m."
+  },
+  {
+    "question": "Is there a computer lab?",
+    "keywords": ["computer lab", "computers", "computer room"],
+    "answer": "Fictional sample: Yes. The computer lab is in the Technology Building and is open during college hours."
+  },
+  {
+    "question": "Are scholarships available?",
+    "keywords": ["scholarships", "financial aid", "help paying", "student funding"],
+    "answer": "Fictional sample: A small number of pretend scholarships are available. Ask the student support desk for details."
+  },
+  {
+    "question": "Is parking available?",
+    "keywords": ["parking", "car park", "park my car"],
+    "answer": "Fictional sample: Student parking is available beside the sports field. A parking pass is required."
+  },
+  {
+    "question": "Are sports available?",
+    "keywords": ["sports", "sports teams", "athletics", "sports field"],
+    "answer": "Fictional sample: Students can join the soccer, basketball, and running clubs."
+  },
+  {
+    "question": "Where can I get help as a student?",
+    "keywords": ["student support", "counseling", "student help", "support desk"],
+    "answer": "Fictional sample: Visit the student support desk in the main building for study advice and general help."
+  }
+]
