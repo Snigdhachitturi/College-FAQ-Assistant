@@ -20,12 +20,26 @@ jobs:
       - name: Get project code
         uses: actions/checkout@v4
 
-      - name: Check Python files
+      - name: Check project files
         run: |
-          python -m compileall -q app.py chatbot.py preprocessing.py
-          python -m json.tool faqs.json > /dev/null
-          test -f requirements.txt
-          test -f Dockerfile
+          echo "Checking Python files..."
+          ls -l
+
+          echo "Checking Python syntax..."
+          python -m compileall app.py chatbot.py preprocessing.py
+
+          echo "Checking FAQ JSON..."
+          python -m json.tool faqs.json
+
+          echo "Checking requirements.txt..."
+          ls -l requirements.txt
+
+          echo "Checking Dockerfile..."
+          ls -l Dockerfile
+
+          echo "All checks completed!"
+
+          echo "All checks completed!"
 
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
