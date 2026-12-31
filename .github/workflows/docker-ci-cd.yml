@@ -20,7 +20,7 @@ jobs:
       - name: Get project code
         uses: actions/checkout@v4
 
-            - name: Find the failing check
+      - name: Find the failing check
         run: |
           echo "1. Checking Python files"
           python -m compileall app.py chatbot.py preprocessing.py
@@ -35,6 +35,7 @@ jobs:
 
           echo "4. Checking Dockerfile"
           ls -l Dockerfile
+
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v3
 
